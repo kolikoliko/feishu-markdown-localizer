@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu Markdown Localizer"
+  short_description: "Localize Feishu Markdown images"
+  default_prompt: "Use $feishu-markdown-localizer to download Feishu Markdown images into local assets folders."
